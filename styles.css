@@ -1,0 +1,103 @@
+/* CSS for Student Learning Hub */
+
+/* Basic page settings */
+body {
+    background-color: white;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #103657;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: white;
+}
+
+/* Navigation links */
+nav {
+    background-color: #174a7e;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+h2 {
+    color: #174a7e;
+}
+
+h3 {
+    color: #103657;
+}
+
+p {
+    line-height: 1.5;
+}
+
+/* Subject cards */
+.card {
+    background-color: #f3f6f8;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #999999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #e5edf3;
+}
+
+/* Form */
+input, textarea {
+    padding: 7px;
+    margin-top: 5px;
+    border: 1px solid #999999;
+}
+
+/* Footer */
+footer {
+    background-color: #103657;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer h3 {
+    color: white;
+}
