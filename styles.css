@@ -1,103 +1,207 @@
-/* CSS for Student Learning Hub */
 
-/* Basic page settings */
+/* Student Learning Hub CSS */
+
 body {
-    background-color: white;
-    color: #333333;
+    margin: 0;
+    background-color: #fbf7ee;
+    color: #302f27;
     font-family: Arial, sans-serif;
     font-size: 16px;
-    margin: 0;
+    line-height: 1.6;
 }
 
 /* Header */
+
 header {
-    background-color: #103657;
+    background-color: #526342;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 30px;
 }
 
 header h1 {
-    color: white;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 0;
 }
 
-/* Navigation links */
+header p {
+    color: #f0eddf;
+}
+
+/* Navigation Bar */
+
 nav {
-    background-color: #174a7e;
+    background-color: #fffdf8;
     text-align: center;
     padding: 12px;
 }
 
 nav a {
-    color: white;
+    color: #3e4c32;
     text-decoration: none;
     font-weight: bold;
     margin: 10px;
+    padding: 8px;
 }
 
-nav a:hover {
-    text-decoration: underline;
-}
+/* Main Content */
 
-/* Main content */
 main {
-    width: 90%;
-    margin: 20px auto;
-    padding: 10px;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 25px 5%;
+    background-color: #fffdf8;
+}
+
+/* Headings */
+
+h2, h3 {
+    color: #3e4c32;
+    font-family: Georgia, serif;
 }
 
 h2 {
-    color: #174a7e;
+    font-size: 28px;
 }
 
 h3 {
-    color: #103657;
+    font-size: 21px;
 }
+
+/* Paragraphs and Links */
 
 p {
-    line-height: 1.5;
-}
-
-/* Subject cards */
-.card {
-    background-color: #f3f6f8;
-    border: 1px solid #cccccc;
-    padding: 15px;
     margin: 10px 0;
 }
 
+a {
+    color: #b65e43;
+}
+
+/* Subject Cards */
+
+.card {
+    box-sizing: border-box;
+    display: inline-block;
+    width: 30%;
+    margin: 15px 1%;
+    padding: 18px;
+    vertical-align: top;
+    background-color: #fbf7ee;
+    border: 1px solid #e5dfd1;
+    border-radius: 10px;
+}
+
+.card p {
+    color: #68675a;
+}
+
+/* Larger content groups on the notes and about pages */
+main > section {
+    box-sizing: border-box;
+    margin: 22px 0;
+    padding: 20px 24px;
+    background-color: #fbf7ee;
+    border: 1px solid #e5dfd1;
+    border-radius: 10px;
+}
+
+.card,
+main > section {
+    box-shadow: 0 3px 12px rgba(48, 47, 39, 0.06);
+}
+
+/* Horizontal Line */
+
+hr {
+    display: none;
+}
+
+/* Lists */
+
+li {
+    padding: 4px;
+}
+
 /* Tables */
+
 table {
     width: 100%;
     border-collapse: collapse;
+    margin: 15px 0;
 }
 
 th, td {
-    border: 1px solid #999999;
-    padding: 10px;
+    border-bottom: 1px solid #e5dfd1;
+    padding: 8px 10px;
     text-align: left;
 }
 
 th {
-    background-color: #e5edf3;
+    color: #302f27;
 }
 
 /* Form */
+
 input, textarea {
-    padding: 7px;
-    margin-top: 5px;
-    border: 1px solid #999999;
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #c9c2b2;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 100px;
+}
+
+input[type="submit"] {
+    width: auto;
+    background-color: #526342;
+    color: white;
+    border: none;
+    padding: 10px 20px;
 }
 
 /* Footer */
+
 footer {
-    background-color: #103657;
-    color: white;
+    background-color: #e9e4d5;
+    color: #302f27;
     text-align: center;
     padding: 20px;
-    margin-top: 30px;
 }
 
 footer h3 {
-    color: white;
+    margin: 5px;
+}
+
+footer p {
+    color: #68675a;
+}
+
+/* Mobile Screen */
+
+@media screen and (max-width: 700px) {
+    main {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .card {
+        display: block;
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    input, textarea {
+        width: 95%;
+    }
 }
